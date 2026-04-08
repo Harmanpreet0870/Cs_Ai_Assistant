@@ -1,0 +1,7 @@
+{
+    "_comment": "Configure your LLM provider here. Supported: openai, gemini, anthropic, custom",
+    "provider": "openai",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model": "gpt-3.5-turbo",
+    "base_url": ""
+}

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS Roadmaps Knowledge Database</title>
+</head>
+<body>
+
+<!-- ============================================================
+     CS ROADMAPS KNOWLEDGE DATABASE
+     Used as offline fallback by dataset_search.py
+     Structure mirrors cs_knowledge_database.html:
+       - Each .card has a <h2> title, <p> description,
+         <ul class="subtopics"> list, and <ul class="resources"> list
+     ============================================================ -->
+
+<div class="card" id="dsa-roadmap">
+    <h2>DSA &amp; Competitive Programming Roadmap</h2>
+    <p>
+        A structured path to mastering Data Structures and Algorithms from scratch
+        through to competitive programming contest readiness. Covers language
+        foundations, core data structures, algorithm paradigms, and advanced
+        topics with platform recommendations and a 6–12 month timeline.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Language Foundation: Pick C++ (recommended for CP), Java, or Python; learn STL/collections and Big-O notation (2–4 weeks)</li>
+        <li>Phase 2 — Core Data Structures: Arrays, strings, two-pointer, sliding window, linked lists, stacks, queues, basic sorting algorithms (4–6 weeks)</li>
+        <li>Phase 3 — Intermediate Structures: Binary trees, BST, heaps/priority queues, hash maps, binary search on arrays and on the answer space (4–6 weeks)</li>
+        <li>Phase 4 — Algorithm Paradigms: Graphs (BFS, DFS, topological sort, Union-Find), shortest paths (Dijkstra, Bellman-Ford), dynamic programming, greedy algorithms (6–8 weeks)</li>
+        <li>Phase 5 — Advanced Topics: Segment trees, Fenwick trees, tries, suffix arrays, bit manipulation, number theory, game theory (ongoing)</li>
+        <li>Practice Platforms: LeetCode for patterns, Codeforces for contests, CSES Problem Set for clean problem sets, HackerRank for structured tracks</li>
+        <li>Contest Preparation: Virtual contests, upsolving, editorial reading, and time-boxed problem solving</li>
+    </ul>
+    <ul class="resources">
+        <li>Introduction to Algorithms (CLRS) — Thomas H. Cormen et al.</li>
+        <li>Competitive Programming 3 (CP3) — Steven Halim</li>
+        <li>MIT OpenCourseWare 6.006 — Introduction to Algorithms (free)</li>
+        <li>Striver's A-Z DSA Sheet — structured problem list on TakeUForward</li>
+        <li>CSES Problem Set — cses.fi (clean, well-categorised problems)</li>
+        <li>NeetCode.io — pattern-based LeetCode solutions with video explanations</li>
+    </ul>
+</div>
+
+<div class="card" id="webdev-roadmap">
+    <h2>Full Stack Web Development Roadmap</h2>
+    <p>
+        A comprehensive path from zero to full stack developer covering both
+        frontend and backend technologies, databases, REST API design, authentication,
+        Docker, and cloud deployment. Follows a practical project-based approach
+        with a recommended 6–12 month timeline.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Frontend Basics: HTML5 semantic elements and accessibility, CSS3 flexbox/grid/responsive design, JavaScript ES6+ DOM, fetch API and async/await (4–6 weeks)</li>
+        <li>Phase 2 — Frontend Framework: React.js (components, hooks, state, React Router) or Vue.js/Angular; state management with Redux Toolkit or Zustand; Tailwind CSS (4–6 weeks)</li>
+        <li>Phase 3 — Backend Development: Node.js + Express.js or Python + Django/FastAPI; REST API design (CRUD, versioning, middleware); JWT and OAuth2 authentication (4–6 weeks)</li>
+        <li>Phase 4 — Databases: SQL with PostgreSQL (joins, indexes, transactions, ORMs); NoSQL with MongoDB (documents, aggregation); deciding when to use SQL vs NoSQL (3–4 weeks)</li>
+        <li>Phase 5 — DevOps &amp; Deployment: Docker and docker-compose, CI/CD with GitHub Actions, deployment on Vercel/Netlify (frontend) and Railway/Render/AWS (backend) (3–4 weeks)</li>
+        <li>Phase 6 — Advanced: WebSockets, GraphQL, Redis caching, CDN, microservices basics, security (CORS, HTTPS, input sanitisation, rate limiting)</li>
+        <li>Projects: Portfolio site, REST API + frontend, e-commerce clone, real-time chat app</li>
+    </ul>
+    <ul class="resources">
+        <li>The Odin Project — theodinproject.com (free, project-based full stack curriculum)</li>
+        <li>Full Stack Open — fullstackopen.com (University of Helsinki, free)</li>
+        <li>Roadmap.sh — roadmap.sh/frontend and roadmap.sh/backend (visual skill maps)</li>
+        <li>JavaScript.info — best free JavaScript reference and tutorial</li>
+        <li>Kevin Powell YouTube — CSS mastery and modern layout techniques</li>
+        <li>Fireship.io — fast-paced modern web dev tutorials</li>
+    </ul>
+</div>
+
+<div class="card" id="ml-ai-roadmap">
+    <h2>Machine Learning &amp; AI Roadmap</h2>
+    <p>
+        A structured path from Python fundamentals through classical machine learning,
+        deep learning, and into specialised domains such as NLP, Computer Vision,
+        and Reinforcement Learning. Emphasises mathematical foundations alongside
+        hands-on implementation. Recommended timeline: 8–14 months.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Python for Data Science: NumPy arrays and broadcasting, Pandas DataFrames, Matplotlib and Seaborn visualisation, exploratory data analysis (3–4 weeks)</li>
+        <li>Phase 2 — Mathematical Foundations: Linear algebra (vectors, matrices, eigenvalues), statistics and probability (distributions, hypothesis testing, Bayes), calculus (derivatives, gradients) (4–6 weeks)</li>
+        <li>Phase 3 — Classical ML with scikit-learn: Supervised (regression, SVM, trees, random forest), unsupervised (K-Means, PCA), model evaluation (cross-validation, ROC-AUC, precision/recall) (4–6 weeks)</li>
+        <li>Phase 4 — Deep Learning with PyTorch or TensorFlow: Neural networks, CNNs for images, RNNs/LSTMs for sequences, Transformers and attention mechanism, transfer learning (6–8 weeks)</li>
+        <li>Phase 5 — NLP Specialisation: HuggingFace Transformers, fine-tuning BERT/GPT, RAG pipelines, embeddings and vector databases</li>
+        <li>Phase 5 — Computer Vision Specialisation: YOLO object detection, image segmentation, OpenCV, custom dataset training</li>
+        <li>Phase 5 — MLOps: MLflow experiment tracking, DVC for data versioning, model deployment with FastAPI and Docker, monitoring model drift</li>
+        <li>Practice: Kaggle competitions, end-to-end project notebooks on GitHub</li>
+    </ul>
+    <ul class="resources">
+        <li>Machine Learning Specialisation — Andrew Ng on Coursera (free to audit)</li>
+        <li>fast.ai — Practical Deep Learning for Coders (free, top-down approach)</li>
+        <li>Hands-On Machine Learning — Aurélien Géron (O'Reilly book)</li>
+        <li>Deep Learning — Goodfellow, Bengio, Courville (free online PDF)</li>
+        <li>StatQuest with Josh Starmer — YouTube (intuitive stats and ML explanations)</li>
+        <li>Kaggle Courses — free micro-courses on pandas, ML, feature engineering</li>
+        <li>3Blue1Brown — Neural networks visual series (YouTube)</li>
+    </ul>
+</div>
+
+<div class="card" id="system-design-roadmap">
+    <h2>System Design Roadmap</h2>
+    <p>
+        A path from scalability fundamentals to designing production-grade distributed
+        systems. Covers core building blocks, design patterns, trade-off analysis,
+        and practice with real-world system case studies. Essential for mid-level and
+        senior engineering interviews at product companies.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Fundamentals: Scalability (vertical vs horizontal), latency/throughput/availability, CAP theorem, BASE vs ACID, SLA/SLO/SLI definitions (3–4 weeks)</li>
+        <li>Phase 2 — Core Building Blocks: Load balancers, caching (Redis, CDN, eviction policies), SQL vs NoSQL databases, sharding and replication, message queues (Kafka, RabbitMQ), API gateways (4–5 weeks)</li>
+        <li>Phase 3 — Design Patterns: Monolith vs microservices, event-driven architecture, CQRS and event sourcing, rate limiting (token bucket, leaky bucket), circuit breaker, distributed transactions and sagas (3–4 weeks)</li>
+        <li>Phase 4 — Practice Designing Real Systems: URL shortener, Twitter/Instagram feed, WhatsApp real-time messaging, Netflix video streaming, Uber ride matching, Google Search crawling and indexing</li>
+        <li>Interview Framework: Clarify requirements → estimate scale → high-level design → deep dive → discuss trade-offs</li>
+        <li>Advanced Topics: Consistent hashing, vector clocks, two-phase commit, distributed consensus (Raft, Paxos)</li>
+    </ul>
+    <ul class="resources">
+        <li>Designing Data-Intensive Applications — Martin Kleppmann (essential book)</li>
+        <li>System Design Primer — github.com/donnemartin/system-design-primer (free)</li>
+        <li>ByteByteGo — Alex Xu's newsletter and YouTube channel</li>
+        <li>Gaurav Sen YouTube — system design concepts with clear animations</li>
+        <li>Engineering blogs: Uber, Netflix, Airbnb, Discord, Cloudflare</li>
+        <li>Google Bigtable, Amazon Dynamo, Apache Kafka original research papers</li>
+    </ul>
+</div>
+
+<div class="card" id="cybersecurity-roadmap">
+    <h2>Cybersecurity Roadmap</h2>
+    <p>
+        A path from networking and OS fundamentals to offensive security (ethical hacking,
+        penetration testing) and defensive security (SOC analysis, incident response).
+        Includes certification guidance and specialisation paths in pentesting, AppSec,
+        and cloud security. Recommended timeline: 6–12 months to entry-level role.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Networking &amp; OS Foundations: OSI and TCP/IP models, IP addressing and subnetting, DNS/HTTP/TLS, Linux command line (permissions, processes, networking), Wireshark traffic analysis (4–6 weeks)</li>
+        <li>Phase 2 — Core Security Concepts: CIA Triad, cryptography (symmetric/asymmetric, hashing, PKI), authentication (MFA, OAuth, SAML), OWASP Top 10 vulnerabilities, MITRE ATT&amp;CK framework (3–4 weeks)</li>
+        <li>Phase 3 — Offensive Security: Reconnaissance (Nmap, Shodan, OSINT), exploitation with Metasploit, web hacking with Burp Suite (SQLi, XSS, IDOR), password attacks (Hashcat), privilege escalation (6–8 weeks)</li>
+        <li>Phase 4 — Defensive Security / Blue Team: SIEM tools (Splunk, ELK Stack), incident response lifecycle, threat hunting, vulnerability management (Nessus), IDS/IPS configuration (4–6 weeks)</li>
+        <li>Specialisation — Penetration Testing: OSCP certification path, report writing, scoping engagements</li>
+        <li>Specialisation — Cloud Security: AWS/Azure security services, IAM hardening, shared responsibility model</li>
+        <li>Specialisation — Malware Analysis: Reverse engineering, IDA Pro, Ghidra, dynamic analysis in sandboxes</li>
+        <li>Certification Path: CompTIA A+ → Network+ → Security+ → CEH / eJPT → OSCP</li>
+    </ul>
+    <ul class="resources">
+        <li>TryHackMe — tryhackme.com (beginner-friendly structured learning paths, browser-based labs)</li>
+        <li>HackTheBox — hackthebox.com (intermediate to advanced CTF-style machines)</li>
+        <li>The Web Application Hacker's Handbook — Stuttard and Pinto</li>
+        <li>TCM Security courses — practical pentesting courses by Heath Adams</li>
+        <li>IppSec YouTube — HackTheBox machine walkthroughs with methodology explanations</li>
+        <li>PortSwigger Web Security Academy — free, interactive web vulnerability labs</li>
+    </ul>
+</div>
+
+<div class="card" id="devops-cloud-roadmap">
+    <h2>DevOps &amp; Cloud Computing Roadmap</h2>
+    <p>
+        A path from Linux and scripting foundations through containerisation,
+        Kubernetes orchestration, CI/CD pipelines, and cloud platform expertise.
+        Covers Infrastructure as Code, observability, and security. Recommended
+        timeline: 8–12 months to junior DevOps or cloud engineer role.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Foundations: Linux (file system, permissions, systemd, cron), networking (TCP/IP, DNS, firewalls), Git branching strategies, Bash scripting for automation (4–5 weeks)</li>
+        <li>Phase 2 — Containerisation: Docker (images, Dockerfiles, volumes, networking), Docker Compose for multi-container apps, container registries (Docker Hub, ECR) (3–4 weeks)</li>
+        <li>Phase 3 — Kubernetes Orchestration: Pods, deployments, services, ingress, ConfigMaps, secrets, Helm package manager, cluster monitoring with kubectl and K9s (4–6 weeks)</li>
+        <li>Phase 4 — CI/CD Pipelines: GitHub Actions workflow YAML, Jenkins pipelines, build/test/scan/deploy/rollback stages, GitOps with ArgoCD or Flux (3–4 weeks)</li>
+        <li>Phase 5 — Cloud Platform: AWS (EC2, S3, RDS, Lambda, VPC, IAM, EKS) or Azure/GCP; Infrastructure as Code with Terraform; configuration management with Ansible (6–8 weeks)</li>
+        <li>Phase 6 — Observability &amp; Security: Prometheus + Grafana monitoring, ELK/Loki logging, alerting and SLOs, secrets management (HashiCorp Vault), IAM best practices, RBAC</li>
+        <li>Certification Path: AWS Cloud Practitioner → AWS Solutions Architect Associate → CKA → Terraform Associate</li>
+    </ul>
+    <ul class="resources">
+        <li>KodeKloud — hands-on labs for Kubernetes, Docker, Terraform, and Linux</li>
+        <li>TechWorld with Nana — YouTube channel with clear DevOps concept videos</li>
+        <li>AWS Official Documentation and free tier for hands-on practice</li>
+        <li>The Phoenix Project — Gene Kim (DevOps culture and principles novel)</li>
+        <li>Roadmap.sh/devops — visual DevOps skill roadmap</li>
+        <li>HashiCorp Learn — learn.hashicorp.com (free Terraform and Vault tutorials)</li>
+    </ul>
+</div>
+
+<div class="card" id="mobile-dev-roadmap">
+    <h2>Mobile Development Roadmap</h2>
+    <p>
+        A path covering Android (Kotlin + Jetpack Compose), iOS (Swift + SwiftUI),
+        and cross-platform development (Flutter and React Native). Includes UI
+        architecture, state management, API integration, local storage, and app
+        store deployment. Recommended timeline: 4–8 months to first production app.
+    </p>
+    <ul class="subtopics">
+        <li>Android Path — Kotlin: Kotlin syntax and coroutines, Jetpack Compose UI, MVVM architecture with ViewModel and StateFlow, Room database, Retrofit for networking, Google Play Store submission</li>
+        <li>iOS Path — Swift: Swift optionals, protocols, closures and generics, SwiftUI views and modifiers, Combine framework, Core Data, URLSession for APIs, App Store submission via TestFlight</li>
+        <li>Flutter (Cross-Platform): Dart language basics, Flutter widget tree and layouts, state management with Riverpod or Bloc, Firebase integration (auth, Firestore, storage), deploy to both Play Store and App Store</li>
+        <li>React Native (Cross-Platform): React Native vs web React differences, Expo managed workflow for beginners, React Navigation, Redux or Zustand state, native modules for device features</li>
+        <li>Common Skills (all paths): REST and GraphQL API integration, offline-first local storage, push notifications, OAuth authentication flows, performance profiling, accessibility</li>
+        <li>Recommended for beginners: Flutter (fastest cross-platform learning curve)</li>
+        <li>Projects: To-do app, weather app, expense tracker, social feed clone, real-time chat</li>
+    </ul>
+    <ul class="resources">
+        <li>Android Developers Official Docs — developer.android.com (Kotlin and Compose codelabs)</li>
+        <li>Hacking with Swift — hackingwithswift.com by Paul Hudson (free iOS curriculum)</li>
+        <li>Flutter Official Codelabs — flutter.dev/docs/codelabs (step-by-step Flutter labs)</li>
+        <li>Philipp Lackner YouTube — Android development with Kotlin (in-depth tutorials)</li>
+        <li>William Candillon YouTube — React Native animations and advanced patterns</li>
+        <li>The Net Ninja YouTube — Flutter and React Native beginner series</li>
+    </ul>
+</div>
+
+<div class="card" id="frontend-roadmap">
+    <h2>Frontend Development Roadmap</h2>
+    <p>
+        A focused path from HTML and CSS fundamentals through JavaScript, React,
+        TypeScript, testing, and performance optimisation. Designed to take a
+        complete beginner to a junior frontend developer role in 5–9 months
+        through a project-driven learning approach.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — HTML &amp; CSS: HTML5 semantic elements, forms and accessibility (ARIA), CSS3 box model, flexbox, grid, animations, responsive design and mobile-first approach (3–4 weeks)</li>
+        <li>Phase 2 — JavaScript: ES6+ features (destructuring, modules, arrow functions), DOM manipulation, async JS (promises, async/await, fetch), closures, event loop, Web APIs (5–6 weeks)</li>
+        <li>Phase 3 — React.js: Components, JSX, props, state, hooks (useState, useEffect, useContext, useMemo), React Router, component composition (5–6 weeks)</li>
+        <li>Phase 4 — Ecosystem: TypeScript types and interfaces, Tailwind CSS, Redux Toolkit or Zustand, Vite build tool, npm/yarn package management (3–4 weeks)</li>
+        <li>Phase 5 — Quality &amp; Performance: Jest and React Testing Library, Cypress for E2E, Lighthouse audits, lazy loading, code splitting, Core Web Vitals (3–4 weeks)</li>
+        <li>Phase 6 — Next Steps: Next.js (SSR, SSG, App Router), GraphQL with Apollo Client, Progressive Web Apps (PWAs), deploy on Vercel</li>
+        <li>Projects: Portfolio site, weather app, e-commerce UI, real-time dashboard, clone of a popular app</li>
+    </ul>
+    <ul class="resources">
+        <li>The Odin Project — theodinproject.com (free project-based frontend curriculum)</li>
+        <li>Frontend Mentor — frontendmentor.io (real-world design challenges to code)</li>
+        <li>JavaScript.info — comprehensive and free JavaScript reference and tutorial</li>
+        <li>Kevin Powell YouTube — CSS mastery, modern layouts, and responsive design</li>
+        <li>Scrimba — interactive coding environment for React and JavaScript courses</li>
+        <li>web.dev — Google's performance and web standards learning resource</li>
+    </ul>
+</div>
+
+<div class="card" id="backend-roadmap">
+    <h2>Backend Development Roadmap</h2>
+    <p>
+        A practical path from language and framework fundamentals to building
+        production-grade REST APIs with authentication, databases, caching, queues,
+        and deployment. Covers Python/Node.js/Java/Go options with a 6–10 month
+        timeline to a backend developer role.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Language &amp; Basics: Python (Django/FastAPI), Node.js (Express), Java (Spring Boot), or Go; OOP concepts, error handling, Git (3–4 weeks)</li>
+        <li>Phase 2 — REST API Design: Routing and middleware, CRUD operations, HTTP verbs and status codes, API versioning, pagination and filtering, testing with Postman (4–5 weeks)</li>
+        <li>Phase 3 — Databases: SQL (PostgreSQL) — schema design, normalisation, joins, indexes, transactions, ORMs; MongoDB — document model, aggregation pipeline; SQL vs NoSQL trade-offs (4–5 weeks)</li>
+        <li>Phase 4 — Authentication &amp; Security: JWT and refresh tokens, OAuth2 and OpenID Connect, bcrypt/Argon2 password hashing, rate limiting, CORS, HTTPS, SQL injection prevention (3–4 weeks)</li>
+        <li>Phase 5 — Advanced: Redis caching (sessions, rate limiting, query cache), background job queues (Bull, Celery), WebSockets, file uploads to S3, email services (3–4 weeks)</li>
+        <li>Phase 6 — Deployment: Docker and docker-compose, Nginx reverse proxy, Linux VPS setup, cloud deployment (Railway, AWS EC2), Sentry error monitoring, environment variable management (3–4 weeks)</li>
+        <li>Projects: Blog REST API, authentication microservice, e-commerce backend, real-time chat API</li>
+    </ul>
+    <ul class="resources">
+        <li>Full Stack Open — fullstackopen.com (Node.js and Express deep dives, free)</li>
+        <li>Hussein Nasser YouTube — backend engineering concepts and database internals</li>
+        <li>FastAPI Official Documentation — fastapi.tiangolo.com (best Python API framework docs)</li>
+        <li>Designing Data-Intensive Applications — Martin Kleppmann (database and systems book)</li>
+        <li>Clean Code — Robert C. Martin (software craftsmanship principles)</li>
+        <li>Redis University — university.redis.com (free Redis courses)</li>
+    </ul>
+</div>
+
+<div class="card" id="data-science-roadmap">
+    <h2>Data Science Roadmap</h2>
+    <p>
+        A structured path from Python and statistics through SQL, machine learning,
+        and data storytelling. Aimed at aspiring data analysts and data scientists
+        with a project portfolio approach via Kaggle. Recommended timeline:
+        6–10 months to a junior data role.
+    </p>
+    <ul class="subtopics">
+        <li>Phase 1 — Python for Data: NumPy vectorised operations, Pandas DataFrames (merging, groupby, pivot tables, missing data), Matplotlib and Seaborn for visualisation and EDA (3–4 weeks)</li>
+        <li>Phase 2 — Statistics &amp; Probability: Descriptive stats, probability distributions, Bayes' theorem, hypothesis testing (t-test, chi-square), p-values, confidence intervals, correlation vs causation (3–4 weeks)</li>
+        <li>Phase 3 — SQL for Data: SELECT, WHERE, GROUP BY, JOINs, window functions, CTEs; PostgreSQL or BigQuery; ETL concepts and intro to Apache Spark (3–4 weeks)</li>
+        <li>Phase 4 — Machine Learning: Supervised (regression, classification, XGBoost), unsupervised (K-Means, PCA, t-SNE), model evaluation, feature engineering, scikit-learn pipelines (5–6 weeks)</li>
+        <li>Phase 5 — Data Storytelling: Jupyter Notebook best practices, dashboards with Tableau or Streamlit, narrative structure in presentations, A/B testing and experimentation design (3–4 weeks)</li>
+        <li>Phase 6 — Real Projects: Kaggle competition submissions, domain-specific case studies (finance, healthcare, sports), 3–5 end-to-end portfolio projects on GitHub</li>
+        <li>Specialisations: Business analytics, NLP for text data, time-series forecasting, recommender systems</li>
+    </ul>
+    <ul class="resources">
+        <li>Kaggle Free Courses — kaggle.com/learn (pandas, SQL, ML, feature engineering)</li>
+        <li>Python for Data Analysis — Wes McKinney (creator of Pandas, O'Reilly book)</li>
+        <li>StatQuest with Josh Starmer — YouTube (intuitive statistics and ML explanations)</li>
+        <li>Storytelling with Data — Cole Nussbaumer Knaflic (data visualisation best practices)</li>
+        <li>Mode Analytics SQL Tutorial — free interactive SQL for data science</li>
+        <li>Streamlit Docs — streamlit.io (build and deploy data apps quickly in Python)</li>
+    </ul>
+</div>
+
+<div class="card" id="software-engineer-roadmap">
+    <h2>Software Engineer from Scratch Roadmap</h2>
+    <p>
+        A general-purpose roadmap for complete beginners aiming to land their
+        first software engineering job. Covers programming foundations, core CS,
+        specialisation, portfolio building, and interview preparation with a
+        10–18 month realistic timeline and consistent daily effort.
+    </p>
+    <ul class="subtopics">
+        <li>Month 1–2 — Programming Foundations: Python or JavaScript basics, OOP fundamentals, version control with Git, CS50 by Harvard recommended as starting point</li>
+        <li>Month 2–4 — Core CS: Data structures (arrays, stacks, queues, trees, graphs, hash maps), algorithms (sorting, searching, recursion, BFS, DFS), Big-O complexity, Linux command line</li>
+        <li>Month 4–7 — Specialisation: Web development (HTML/CSS/JS → React → backend), Data/ML (Pandas → scikit-learn → deep learning), Mobile (Flutter or React Native), or DevOps (Docker → K8s → Cloud)</li>
+        <li>Month 7–9 — Portfolio Building: 3–5 projects with GitHub repos, README documentation, 2+ deployed projects, open source contributions via good-first-issue</li>
+        <li>Month 9–12 — Interview Preparation: LeetCode 100–150 problems (Easy to Medium), system design basics, ATS-friendly 1-page resume, LinkedIn optimisation, mock interviews on Pramp</li>
+        <li>Mindset: Consistency over intensity (30+ mins daily), build projects you find interesting, avoid tutorial-hopping, join tech communities</li>
+    </ul>
+    <ul class="resources">
+        <li>CS50 — cs50.harvard.edu (Harvard's free intro to Computer Science)</li>
+        <li>The Odin Project — theodinproject.com (free full stack curriculum)</li>
+        <li>freeCodeCamp — freecodecamp.org (free certifications and projects)</li>
+        <li>NeetCode.io — LeetCode patterns with video explanations</li>
+        <li>Cracking the Coding Interview — Gayle Laakmann McDowell</li>
+        <li>Pramp — pramp.com (free peer mock technical interviews)</li>
+    </ul>
+</div>
+
+<div class="card" id="faang-interview-roadmap">
+    <h2>FAANG &amp; Product Company Interview Roadmap</h2>
+    <p>
+        A targeted preparation plan for cracking technical interviews at top product-based
+        companies. Covers DSA pattern mastery, system design frameworks, behavioural
+        interview strategies (STAR + Amazon Leadership Principles), and mock interview
+        practice. Recommended preparation window: 3–6 months.
+    </p>
+    <ul class="subtopics">
+        <li>DSA Mastery: Learn patterns — two pointers, sliding window, binary search, BFS/DFS, dynamic programming (1D, 2D, tree DP), monotonic stack, union-find, backtracking</li>
+        <li>Problem Target: LeetCode Blind 75 → NeetCode 150 → topic-wise grinding; always analyse time and space complexity and practice explaining out loud</li>
+        <li>System Design Framework: Clarify requirements → estimate scale (QPS, storage) → high-level design → deep dive bottlenecks → trade-off discussion</li>
+        <li>Must-Know Systems: URL shortener, rate limiter, WhatsApp, YouTube, Uber, Twitter feed, Google Search, Netflix streaming</li>
+        <li>Behavioural Interviews: STAR method, 8–10 prepared stories, Amazon 16 Leadership Principles, self-introduction, failure stories, conflict resolution</li>
+        <li>Mock Interviews: Pramp (free peer mocks), Interviewing.io (engineer mocks), self-recording for communication review</li>
+        <li>Timeline Strategy: Weeks 1–6 easy problems + fundamentals; weeks 7–14 medium problems by topic; weeks 15–18 hard problems + mocks + system design revision; apply to 20–30 companies</li>
+    </ul>
+    <ul class="resources">
+        <li>NeetCode.io — LeetCode patterns with video explanations and structured roadmap</li>
+        <li>Cracking the Coding Interview — Gayle Laakmann McDowell (essential interview prep book)</li>
+        <li>Designing Data-Intensive Applications — Martin Kleppmann (system design deep dive)</li>
+        <li>ByteByteGo — Alex Xu's system design newsletter and YouTube</li>
+        <li>Interviewing.io — anonymous mock interviews with real engineers</li>
+        <li>levels.fyi — salary benchmarks and interview experiences at top companies</li>
+    </ul>
+</div>
+
+</body>
+</html>

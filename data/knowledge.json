@@ -1,0 +1,653 @@
+[
+    {
+        "id": 1,
+        "topic": "DBMS",
+        "question": "What is normalization?",
+        "answer_short": "Normalization removes redundancy in databases by organizing data into related tables.",
+        "answer_detailed": "Normalization is the process of organizing a relational database to reduce data redundancy and improve data integrity. It involves decomposing tables into smaller, well-structured tables and defining relationships between them. The main normal forms are 1NF (atomic values), 2NF (no partial dependencies), 3NF (no transitive dependencies), and BCNF (every determinant is a candidate key)."
+    },
+    {
+        "id": 2,
+        "topic": "DBMS",
+        "question": "What is a primary key?",
+        "answer_short": "A primary key uniquely identifies each record in a database table.",
+        "answer_detailed": "A primary key is a column (or set of columns) in a relational database table that uniquely identifies every row. It must contain unique values and cannot have NULLs. Each table can have only one primary key. It is used to establish relationships with foreign keys in other tables, enforcing referential integrity across the database."
+    },
+    {
+        "id": 3,
+        "topic": "DBMS",
+        "question": "What is a foreign key?",
+        "answer_short": "A foreign key links one table to the primary key of another table.",
+        "answer_detailed": "A foreign key is a column in a relational database table that creates a link to the primary key of another table. It enforces referential integrity by ensuring that values in the foreign key column must match existing values in the referenced primary key column."
+    },
+    {
+        "id": 4,
+        "topic": "DBMS",
+        "question": "What is ACID in databases?",
+        "answer_short": "ACID stands for Atomicity, Consistency, Isolation, Durability — properties ensuring reliable transactions.",
+        "answer_detailed": "ACID is a set of properties that guarantee reliable database transactions. Atomicity ensures a transaction is all-or-nothing. Consistency ensures the database moves from one valid state to another. Isolation ensures concurrent transactions don't interfere with each other. Durability ensures committed transactions persist even after system failures."
+    },
+    {
+        "id": 5,
+        "topic": "DBMS",
+        "question": "What is SQL JOIN?",
+        "answer_short": "JOIN combines rows from two or more tables based on a related column.",
+        "answer_detailed": "SQL JOIN is used to combine rows from two or more tables based on a related column. Types include: INNER JOIN (matching rows from both), LEFT JOIN (all left + matches right), RIGHT JOIN (all right + matches left), FULL OUTER JOIN (all from both), and CROSS JOIN (cartesian product)."
+    },
+    {
+        "id": 6,
+        "topic": "DBMS",
+        "question": "What is indexing in databases?",
+        "answer_short": "Indexing creates a data structure to speed up data retrieval in database tables.",
+        "answer_detailed": "Indexing is a database optimization technique that creates a separate data structure (like B-tree or hash index) to allow faster row lookups without scanning the entire table. Indexes speed up SELECT queries and WHERE clauses but slow down INSERT/UPDATE/DELETE operations because the index must also be updated. Types include primary, unique, composite, and full-text indexes."
+    },
+    {
+        "id": 7,
+        "topic": "OS",
+        "question": "What is a process in operating systems?",
+        "answer_short": "A process is a program in execution with its own memory space and resources.",
+        "answer_detailed": "A process is an instance of a program being executed by the OS. It includes the program code, current activity (program counter, registers), a stack, a data section, and a heap. The OS manages processes through states: New, Ready, Running, Waiting, and Terminated. Each process has a unique Process ID (PID)."
+    },
+    {
+        "id": 8,
+        "topic": "OS",
+        "question": "What is a thread?",
+        "answer_short": "A thread is the smallest unit of CPU execution within a process.",
+        "answer_detailed": "A thread is the smallest sequence of instructions managed independently by the OS scheduler. Threads within the same process share memory and resources but have their own stack, registers, and program counter. Multithreading allows concurrent execution within a process."
+    },
+    {
+        "id": 9,
+        "topic": "OS",
+        "question": "What is deadlock?",
+        "answer_short": "Deadlock occurs when processes are stuck waiting for resources held by each other.",
+        "answer_detailed": "Deadlock is a situation where two or more processes are unable to proceed because each is waiting for a resource held by another. Four conditions must hold simultaneously: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. Solutions include prevention, avoidance (Banker's algorithm), detection, and recovery."
+    },
+    {
+        "id": 10,
+        "topic": "OS",
+        "question": "What is virtual memory?",
+        "answer_short": "Virtual memory uses disk space to extend physical RAM, allowing larger programs to run.",
+        "answer_detailed": "Virtual memory creates an illusion of a very large main memory using disk storage. Each process gets its own virtual address space, mapped to physical addresses via page tables. Key concepts include page faults, demand paging, and page replacement algorithms (LRU, FIFO, Optimal)."
+    },
+    {
+        "id": 11,
+        "topic": "OS",
+        "question": "What is CPU scheduling?",
+        "answer_short": "CPU scheduling decides which process runs on the CPU at any given time.",
+        "answer_detailed": "CPU scheduling is the mechanism by which the OS decides which process in the ready queue gets CPU time. Common algorithms: FCFS, SJF, Priority Scheduling, Round Robin, and Multilevel Queue. Scheduling can be preemptive or non-preemptive."
+    },
+    {
+        "id": 12,
+        "topic": "OS",
+        "question": "What is paging?",
+        "answer_short": "Paging divides memory into fixed-size blocks to manage allocation without external fragmentation.",
+        "answer_detailed": "Paging is a memory management scheme that divides physical memory into fixed-size frames and logical memory into same-size pages. The OS maintains a page table mapping virtual pages to physical frames. Paging eliminates external fragmentation. TLB caches recent page table entries for faster lookups."
+    },
+    {
+        "id": 13,
+        "topic": "DSA",
+        "question": "What is a linked list?",
+        "answer_short": "A linked list is a linear data structure where elements are connected via pointers.",
+        "answer_detailed": "A linked list is a linear data structure where each node contains data and a pointer to the next node. Types include: Singly Linked List, Doubly Linked List, and Circular Linked List. Insertion and deletion are O(1) at known positions, but access is O(n)."
+    },
+    {
+        "id": 14,
+        "topic": "DSA",
+        "question": "What is a binary search tree?",
+        "answer_short": "A BST is a tree where left children are smaller and right children are larger, enabling O(log n) search.",
+        "answer_detailed": "A Binary Search Tree is a binary tree where for every node, all values in the left subtree are less and all values in the right subtree are greater. This enables O(log n) average searching, insertion, and deletion. Self-balancing BSTs like AVL and Red-Black trees maintain O(log n) guarantees."
+    },
+    {
+        "id": 15,
+        "topic": "DSA",
+        "question": "What is time complexity?",
+        "answer_short": "Time complexity measures how an algorithm's runtime scales with input size.",
+        "answer_detailed": "Time complexity is expressed using Big-O notation describing the upper bound. Common complexities: O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n) linearithmic, O(n²) quadratic, O(2ⁿ) exponential."
+    },
+    {
+        "id": 16,
+        "topic": "DSA",
+        "question": "What is a hash table?",
+        "answer_short": "A hash table stores key-value pairs using a hash function for O(1) average lookups.",
+        "answer_detailed": "A hash table maps keys to values using a hash function that computes an index into an array of buckets. Average-case operations are O(1). Collisions are resolved using chaining or open addressing."
+    },
+    {
+        "id": 17,
+        "topic": "DSA",
+        "question": "What is recursion?",
+        "answer_short": "Recursion is when a function calls itself to solve smaller subproblems.",
+        "answer_detailed": "Recursion is a technique where a function calls itself with modified arguments. Every recursive function needs a base case to prevent infinite recursion. It uses the call stack to remember state. Examples include factorial, Fibonacci, tree traversals, and merge sort."
+    },
+    {
+        "id": 18,
+        "topic": "DSA",
+        "question": "What is dynamic programming?",
+        "answer_short": "DP solves complex problems by breaking them into overlapping subproblems and storing results.",
+        "answer_detailed": "Dynamic Programming solves problems by breaking them into overlapping subproblems and storing solutions. Two approaches: Top-down (memoization) and Bottom-up (tabulation). Applies when a problem has optimal substructure and overlapping subproblems. Classic examples: Fibonacci, Knapsack, LCS, Coin Change."
+    },
+    {
+        "id": 19,
+        "topic": "DSA",
+        "question": "What is a stack?",
+        "answer_short": "A stack is a LIFO (Last In, First Out) data structure.",
+        "answer_detailed": "A stack follows the Last In, First Out principle. Operations: push (add), pop (remove), peek (view top). All O(1). Used in function calls, expression evaluation, undo operations, backtracking, and DFS traversal."
+    },
+    {
+        "id": 20,
+        "topic": "DSA",
+        "question": "What is a queue?",
+        "answer_short": "A queue is a FIFO (First In, First Out) data structure.",
+        "answer_detailed": "A queue follows First In, First Out. Elements are added at rear (enqueue) and removed from front (dequeue). Variants: circular queue, deque, and priority queue. Used in BFS, CPU scheduling, and async request handling."
+    },
+    {
+        "id": 21,
+        "topic": "DSA",
+        "question": "What is a graph?",
+        "answer_short": "A graph is a data structure with nodes (vertices) connected by edges.",
+        "answer_detailed": "A graph consists of vertices and edges. Types: directed/undirected, weighted/unweighted, cyclic/acyclic. Represented via adjacency matrix or adjacency list. Key algorithms: BFS, DFS, Dijkstra's, Kruskal's/Prim's."
+    },
+    {
+        "id": 22,
+        "topic": "DSA",
+        "question": "What is sorting?",
+        "answer_short": "Sorting arranges elements in a specific order like ascending or descending.",
+        "answer_detailed": "Key algorithms: Bubble Sort O(n²), Selection Sort O(n²), Insertion Sort O(n²), Merge Sort O(n log n), Quick Sort O(n log n) average, Heap Sort O(n log n). Choice depends on data size, memory constraints, and stability requirements."
+    },
+    {
+        "id": 23,
+        "topic": "CN",
+        "question": "What is the OSI model?",
+        "answer_short": "The OSI model is a 7-layer framework that standardizes network communication.",
+        "answer_detailed": "The OSI model has 7 layers: Physical (bits), Data Link (frames, MAC), Network (packets, IP), Transport (segments, TCP/UDP), Session (connections), Presentation (encryption), and Application (HTTP, DNS). Each layer serves the layer above and uses the layer below."
+    },
+    {
+        "id": 24,
+        "topic": "CN",
+        "question": "What is TCP vs UDP?",
+        "answer_short": "TCP is reliable and connection-oriented; UDP is faster but unreliable and connectionless.",
+        "answer_detailed": "TCP provides reliable, ordered delivery with error checking and flow control using a three-way handshake. UDP is connectionless with no delivery guarantees, making it faster. TCP is used for web/email/file transfer; UDP for streaming, gaming, and DNS."
+    },
+    {
+        "id": 25,
+        "topic": "CN",
+        "question": "What is DNS?",
+        "answer_short": "DNS translates human-readable domain names into IP addresses.",
+        "answer_detailed": "DNS is a hierarchical system translating domain names to IP addresses. Resolution involves browser cache, OS cache, recursive resolver, root servers, TLD servers, and authoritative servers. Uses UDP port 53. Record types: A, AAAA, CNAME, MX, NS."
+    },
+    {
+        "id": 26,
+        "topic": "CN",
+        "question": "What is HTTP?",
+        "answer_short": "HTTP is the protocol used for transferring web pages over the internet.",
+        "answer_detailed": "HTTP is an application-layer request-response protocol. Methods: GET, POST, PUT, DELETE. Status codes: 2xx success, 3xx redirect, 4xx client error, 5xx server error. HTTP is stateless. HTTPS adds TLS encryption. HTTP/2 added multiplexing; HTTP/3 uses QUIC."
+    },
+    {
+        "id": 27,
+        "topic": "OOP",
+        "question": "What is encapsulation?",
+        "answer_short": "Encapsulation bundles data and methods together, hiding internal details.",
+        "answer_detailed": "Encapsulation bundles data and methods within a class while restricting direct access using access modifiers: private, protected, and public. It promotes data hiding, reduces coupling, and improves maintainability."
+    },
+    {
+        "id": 28,
+        "topic": "OOP",
+        "question": "What is inheritance?",
+        "answer_short": "Inheritance lets a class acquire properties and behaviors from a parent class.",
+        "answer_detailed": "Inheritance allows a child class to inherit attributes and methods from a parent class, promoting code reuse. Types: single, multiple, multilevel, hierarchical, and hybrid. Method overriding allows specialized implementations."
+    },
+    {
+        "id": 29,
+        "topic": "OOP",
+        "question": "What is polymorphism?",
+        "answer_short": "Polymorphism allows objects to take many forms — same interface, different behavior.",
+        "answer_detailed": "Polymorphism means 'many forms'. Compile-time: method/operator overloading. Runtime: method overriding with virtual functions. It enables flexible, extensible code where the method called is determined by the object's type at runtime."
+    },
+    {
+        "id": 30,
+        "topic": "OOP",
+        "question": "What is abstraction?",
+        "answer_short": "Abstraction hides complex implementation details and shows only essential features.",
+        "answer_detailed": "Abstraction hides implementation complexity while exposing only necessary interfaces. Achieved through abstract classes and interfaces. Reduces complexity and allows focusing on what an object does rather than how."
+    },
+    {
+        "id": 31,
+        "topic": "DSA",
+        "question": "What is quicksort?",
+        "answer_short": "Quicksort is a divide-and-conquer sorting algorithm with O(n log n) average time complexity.",
+        "answer_detailed": "Quicksort picks a pivot element and partitions the array so elements less than the pivot go left and greater go right, then recursively sorts both halves. Average time: O(n log n), worst case O(n²) with bad pivot. In-place and cache-friendly. Randomized quicksort avoids worst case in practice."
+    },
+    {
+        "id": 32,
+        "topic": "DSA",
+        "question": "What is merge sort?",
+        "answer_short": "Merge sort divides the array in half, sorts each half, then merges them — O(n log n) always.",
+        "answer_detailed": "Merge sort is a stable, divide-and-conquer sorting algorithm. It splits the array into halves, recursively sorts them, and merges the sorted halves. Time complexity is O(n log n) in all cases. Space complexity is O(n). Preferred when stability is required or when sorting linked lists."
+    },
+    {
+        "id": 33,
+        "topic": "DSA",
+        "question": "What is binary search?",
+        "answer_short": "Binary search finds an element in a sorted array by repeatedly halving the search range — O(log n).",
+        "answer_detailed": "Binary search works on sorted arrays by comparing the target to the middle element. If target < mid, search left half; if target > mid, search right half; otherwise found. Time complexity O(log n), space O(1) iterative. Requires the array to be sorted beforehand."
+    },
+    {
+        "id": 34,
+        "topic": "DSA",
+        "question": "What is Dijkstra's algorithm?",
+        "answer_short": "Dijkstra's algorithm finds the shortest path from a source to all vertices in a weighted graph.",
+        "answer_detailed": "Dijkstra's algorithm uses a priority queue (min-heap) to greedily explore the nearest unvisited vertex. It maintains a distance array initialized to infinity except the source (0). For each vertex, it relaxes edges to neighbors. Time: O((V + E) log V) with a binary heap. Only works with non-negative edge weights."
+    },
+    {
+        "id": 35,
+        "topic": "DSA",
+        "question": "What is BFS?",
+        "answer_short": "BFS (Breadth-First Search) explores a graph level by level using a queue.",
+        "answer_detailed": "Breadth-First Search starts at a source node and explores all neighbors before going deeper. Uses a queue (FIFO). Time: O(V + E). Used for shortest path in unweighted graphs, level-order traversal, and connectivity checks. Visited array prevents revisiting nodes."
+    },
+    {
+        "id": 36,
+        "topic": "DSA",
+        "question": "What is DFS?",
+        "answer_short": "DFS (Depth-First Search) explores a graph by going as deep as possible before backtracking.",
+        "answer_detailed": "Depth-First Search uses a stack (or recursion) to explore as far as possible along each branch before backtracking. Time: O(V + E). Used for cycle detection, topological sort, finding connected components, and maze solving."
+    },
+    {
+        "id": 37,
+        "topic": "DSA",
+        "question": "What is a heap or priority queue?",
+        "answer_short": "A heap is a tree-based structure where the parent is always greater (max-heap) or smaller (min-heap) than children.",
+        "answer_detailed": "A binary heap is a complete binary tree satisfying the heap property. Max-heap: parent >= children. Min-heap: parent <= children. Supports insert and extract-min/max in O(log n). Implemented as an array. Used in Dijkstra's, Prim's, heap sort, and task scheduling."
+    },
+    {
+        "id": 38,
+        "topic": "DSA",
+        "question": "What is a pointer?",
+        "answer_short": "A pointer is a variable that stores the memory address of another variable.",
+        "answer_detailed": "A pointer holds the address of a memory location. In C/C++, declared with * (e.g., int *p). Dereferencing (*p) accesses the value at that address. Pointers enable dynamic memory allocation, arrays, linked lists, and passing large data efficiently to functions. Null pointer points to address 0."
+    },
+    {
+        "id": 39,
+        "topic": "DSA",
+        "question": "What is a tree data structure?",
+        "answer_short": "A tree is a hierarchical data structure with a root node and child nodes connected by edges.",
+        "answer_detailed": "A tree is a non-linear hierarchical structure. Key terms: root (top node), parent/child, leaf (no children), height (longest path from root to leaf), depth (distance from root). Types: binary tree, BST, AVL, B-tree, trie, segment tree. Used in file systems, databases, and expression parsing."
+    },
+    {
+        "id": 40,
+        "topic": "DSA",
+        "question": "What is greedy algorithm?",
+        "answer_short": "A greedy algorithm makes the locally optimal choice at each step hoping to find the global optimum.",
+        "answer_detailed": "Greedy algorithms build solutions step by step, always picking the most beneficial option available. They are simple and fast but don't always yield the optimal solution. Examples: Dijkstra's, Prim's MST, Kruskal's MST, Huffman encoding, activity selection problem. Work when the problem has the greedy-choice property."
+    },
+    {
+        "id": 41,
+        "topic": "OS",
+        "question": "What is an operating system?",
+        "answer_short": "An OS is system software that manages hardware resources and provides services to programs.",
+        "answer_detailed": "An operating system is the core software that acts as an intermediary between users/applications and hardware. Key functions: process management, memory management, file system management, I/O management, and security. Examples: Linux, Windows, macOS. The kernel is the core component running in privileged mode."
+    },
+    {
+        "id": 42,
+        "topic": "OS",
+        "question": "What is context switching?",
+        "answer_short": "Context switching saves the state of one process and loads another to switch CPU execution.",
+        "answer_detailed": "Context switching is the OS mechanism to switch the CPU from one process/thread to another. The OS saves the current process state (registers, PC, memory maps) in its PCB and loads the next process's PCB. It enables multitasking but introduces overhead. Triggered by interrupts, system calls, or scheduler timeouts."
+    },
+    {
+        "id": 43,
+        "topic": "OS",
+        "question": "What is a semaphore?",
+        "answer_short": "A semaphore is a synchronization primitive that controls access to shared resources using a counter.",
+        "answer_detailed": "A semaphore is an integer variable used for process synchronization. Binary semaphore (0 or 1) acts like a mutex. Counting semaphore tracks available resources. Operations: wait (P) decrements the count; signal (V) increments it. Used to solve classic problems: producer-consumer, readers-writers, dining philosophers."
+    },
+    {
+        "id": 44,
+        "topic": "OS",
+        "question": "What is a mutex?",
+        "answer_short": "A mutex is a locking mechanism that ensures only one thread accesses a critical section at a time.",
+        "answer_detailed": "A mutex (mutual exclusion) is a synchronization object that prevents multiple threads from simultaneously executing critical sections. A thread locks the mutex before entering and unlocks it when done. Unlike semaphores, a mutex must be released by the thread that acquired it. Used to prevent race conditions."
+    },
+    {
+        "id": 45,
+        "topic": "OS",
+        "question": "What is thrashing in OS?",
+        "answer_short": "Thrashing occurs when a system spends more time swapping pages than executing processes.",
+        "answer_detailed": "Thrashing happens when the OS is constantly swapping pages in and out of memory due to insufficient physical RAM for the active working sets. CPU utilization drops sharply. Solutions: reduce degree of multiprogramming, use working-set model, or add more RAM."
+    },
+    {
+        "id": 46,
+        "topic": "CN",
+        "question": "What is the TCP three-way handshake?",
+        "answer_short": "TCP establishes a connection using SYN, SYN-ACK, and ACK messages between client and server.",
+        "answer_detailed": "The TCP three-way handshake: (1) Client sends SYN to initiate connection. (2) Server responds with SYN-ACK. (3) Client sends ACK to confirm. Connection is now established. This ensures both sides are ready and sequence numbers are synchronized. Connection teardown uses a four-way FIN-ACK sequence."
+    },
+    {
+        "id": 47,
+        "topic": "CN",
+        "question": "What is IP address?",
+        "answer_short": "An IP address is a unique numerical label assigned to each device on a network.",
+        "answer_detailed": "An IP address identifies a device on a network. IPv4 uses 32-bit addresses (e.g., 192.168.1.1) supporting ~4.3 billion addresses. IPv6 uses 128-bit addresses. Classes: A, B, C, D, E. Private ranges (RFC 1918): 10.x.x.x, 172.16-31.x.x, 192.168.x.x. NAT maps private IPs to a public IP."
+    },
+    {
+        "id": 48,
+        "topic": "CN",
+        "question": "What is subnetting?",
+        "answer_short": "Subnetting divides a network into smaller sub-networks to improve efficiency and security.",
+        "answer_detailed": "Subnetting splits an IP network into smaller subnets using a subnet mask. The mask separates the network and host portions. CIDR notation (e.g., 192.168.1.0/24) specifies prefix length. Benefits: reduces broadcast traffic, improves security, better IP utilization. VLSM allows variable-length subnets."
+    },
+    {
+        "id": 49,
+        "topic": "CN",
+        "question": "What is routing?",
+        "answer_short": "Routing is the process of selecting paths in a network to forward data packets.",
+        "answer_detailed": "Routers forward packets based on routing tables. Static routing: manually configured. Dynamic routing: uses protocols (RIP, OSPF, BGP) to automatically update tables. OSPF uses Dijkstra's algorithm (link-state). RIP uses Bellman-Ford (distance-vector). BGP is used for inter-AS internet routing."
+    },
+    {
+        "id": 50,
+        "topic": "CN",
+        "question": "What is a firewall?",
+        "answer_short": "A firewall filters incoming and outgoing network traffic based on security rules.",
+        "answer_detailed": "A firewall is a security system that monitors and controls network traffic based on predefined rules. Types: packet-filtering (inspects headers), stateful (tracks connections), application-layer (deep inspection), and next-generation (combines all). Can be hardware or software. Works at Layer 3/4 (network/transport)."
+    },
+    {
+        "id": 51,
+        "topic": "OOP",
+        "question": "What is a class and object?",
+        "answer_short": "A class is a blueprint; an object is an instance of that class with actual data.",
+        "answer_detailed": "A class defines attributes (fields) and behaviors (methods) for objects. An object is a specific instance of a class with its own state. Example: Car class with attributes (color, speed) and methods (drive, brake). Objects are created with the 'new' keyword in Java/C++. Multiple objects can share the same class definition."
+    },
+    {
+        "id": 52,
+        "topic": "OOP",
+        "question": "What is method overloading?",
+        "answer_short": "Method overloading defines multiple methods with the same name but different parameters.",
+        "answer_detailed": "Method overloading (compile-time polymorphism) allows a class to have multiple methods with the same name but different parameter lists (type, number, or order). The compiler determines which version to call based on arguments. Return type alone cannot distinguish overloaded methods."
+    },
+    {
+        "id": 53,
+        "topic": "OOP",
+        "question": "What is method overriding?",
+        "answer_short": "Method overriding lets a subclass redefine a method from its parent class.",
+        "answer_detailed": "Method overriding (runtime polymorphism) allows a subclass to provide a specific implementation for a method already defined in the parent class. The method signature must match exactly. Uses @Override annotation in Java. Resolved at runtime using virtual dispatch. Enables dynamic polymorphism."
+    },
+    {
+        "id": 54,
+        "topic": "OOP",
+        "question": "What is an interface?",
+        "answer_short": "An interface defines a contract of methods that implementing classes must provide.",
+        "answer_detailed": "An interface declares method signatures without implementations (in most languages). Classes that implement an interface must provide all method bodies. Supports multiple inheritance of type. In Java 8+, interfaces can have default/static methods. Used to achieve abstraction and loose coupling."
+    },
+    {
+        "id": 55,
+        "topic": "OOP",
+        "question": "What is a constructor?",
+        "answer_short": "A constructor is a special method called when an object is created to initialize its state.",
+        "answer_detailed": "A constructor has the same name as the class and no return type. Called automatically on object creation. Default constructor: no parameters. Parameterized constructor: accepts arguments. Copy constructor: creates a copy of an existing object. In Java, if no constructor is defined, the compiler provides a default one."
+    },
+    {
+        "id": 56,
+        "topic": "DBMS",
+        "question": "What is a transaction in databases?",
+        "answer_short": "A transaction is a sequence of operations executed as a single logical unit of work.",
+        "answer_detailed": "A transaction is a sequence of DB operations that must all succeed or all fail (atomicity). It begins with BEGIN and ends with COMMIT (success) or ROLLBACK (failure). ACID properties ensure correctness. Transactions prevent partial updates that could corrupt data."
+    },
+    {
+        "id": 57,
+        "topic": "DBMS",
+        "question": "What is a view in SQL?",
+        "answer_short": "A SQL view is a virtual table based on a stored query.",
+        "answer_detailed": "A view is a named SELECT query stored in the database. It behaves like a table but doesn't store data itself. Benefits: simplifies complex queries, provides security by exposing only certain columns, and abstracts schema changes. Materialized views store the result physically for performance."
+    },
+    {
+        "id": 58,
+        "topic": "DBMS",
+        "question": "What is NoSQL database?",
+        "answer_short": "NoSQL databases store non-relational data in formats like documents, key-value, graphs, or columns.",
+        "answer_detailed": "NoSQL databases don't use the traditional relational model. Types: Document (MongoDB — JSON), Key-Value (Redis — fast cache), Column-family (Cassandra — wide rows), Graph (Neo4j — relationships). Designed for horizontal scaling, flexible schemas, and high availability. CAP theorem governs consistency/availability trade-offs."
+    },
+    {
+        "id": 59,
+        "topic": "DSA",
+        "question": "What is memoization?",
+        "answer_short": "Memoization caches the results of function calls to avoid recomputing the same subproblems.",
+        "answer_detailed": "Memoization is a top-down dynamic programming technique where results of expensive function calls are stored (in a dictionary/array) and returned when the same inputs occur again. Reduces exponential recursion to polynomial time. Example: Fibonacci with memoization is O(n) vs O(2^n) naive recursion."
+    },
+    {
+        "id": 60,
+        "topic": "DSA",
+        "question": "What is a trie?",
+        "answer_short": "A trie is a tree-like structure used to store strings for fast prefix-based searching.",
+        "answer_detailed": "A trie (prefix tree) stores strings character by character. Each node represents a character, and paths from root to nodes form prefixes/words. Operations: insert, search, startsWith — all O(L) where L is string length. Used in autocomplete, spell checkers, and IP routing tables."
+    },
+    {
+        "id": 61,
+        "topic": "CN",
+        "question": "What is encryption?",
+        "answer_short": "Encryption transforms data into an unreadable format to protect it from unauthorized access.",
+        "answer_detailed": "Encryption converts plaintext to ciphertext using an algorithm and key. Symmetric encryption (AES, DES) uses the same key for encryption/decryption. Asymmetric encryption (RSA) uses a public key to encrypt and private key to decrypt. TLS uses asymmetric for key exchange, then symmetric for data. HTTPS = HTTP + TLS."
+    },
+    {
+        "id": 62,
+        "topic": "OS",
+        "question": "What is file system?",
+        "answer_short": "A file system organizes and manages how data is stored and retrieved on storage devices.",
+        "answer_detailed": "A file system defines how data is stored on disk. Components: directories, files, metadata (inode). Common types: FAT32, NTFS (Windows), ext4 (Linux), APFS (macOS). Key operations: create, read, write, delete, seek. Journaling file systems (ext4, NTFS) keep logs for crash recovery."
+    },
+    {
+        "id": 63,
+        "topic": "OOP",
+        "question": "What is design pattern?",
+        "answer_short": "Design patterns are reusable solutions to common software design problems.",
+        "answer_detailed": "Design patterns are proven templates for solving recurring design problems. Categories: Creational (Factory, Singleton, Builder), Structural (Adapter, Decorator, Composite), Behavioral (Observer, Strategy, Command). Introduced by the Gang of Four book. They improve code reusability, flexibility, and communication among developers."
+    },
+    {
+        "id": 64,
+        "topic": "DSA",
+        "question": "What is space complexity?",
+        "answer_short": "Space complexity measures the memory an algorithm uses relative to input size.",
+        "answer_detailed": "Space complexity accounts for all memory used: input space, auxiliary space (extra memory), and stack space for recursion. Expressed in Big-O. Example: Merge sort uses O(n) extra space; quicksort O(log n) stack space. In-place algorithms use O(1) extra space. Trade-offs exist between time and space."
+    },
+    {
+        "id": 65,
+        "topic": "CN",
+        "question": "What is a socket?",
+        "answer_short": "A socket is an endpoint for network communication between two processes.",
+        "answer_detailed": "A socket is identified by an IP address + port number. Types: TCP socket (stream, reliable) and UDP socket (datagram, unreliable). Socket API: socket(), bind(), listen(), accept(), connect(), send(), recv(), close(). Used in all network communication — web servers, chat apps, file transfers."
+    },
+    {
+        "id": 66,
+        "topic": "OOP",
+        "question": "What is OOP or object-oriented programming?",
+        "answer_short": "OOP is a programming paradigm that organizes code into objects with data and behavior.",
+        "answer_detailed": "Object-Oriented Programming (OOP) models software as a collection of objects. Each object bundles data (attributes) and behavior (methods). Core principles: Encapsulation (hiding internal state), Inheritance (reusing code from parent classes), Polymorphism (same interface, different behavior), and Abstraction (hiding complexity). Languages: Java, C++, Python, C#."
+    },
+    {
+        "id": 67,
+        "topic": "DBMS",
+        "question": "What is a database?",
+        "answer_short": "A database is an organized collection of structured data stored and managed electronically.",
+        "answer_detailed": "A database stores data in an organized way for easy access, management, and update. A DBMS (Database Management System) manages databases. Types: Relational (MySQL, PostgreSQL), NoSQL (MongoDB, Redis), NewSQL. Key concepts: tables, rows, columns, queries (SQL), indexes, transactions. Used in web apps, banking, healthcare, e-commerce."
+    },
+    {
+        "id": 68,
+        "topic": "CN",
+        "question": "What is a computer network?",
+        "answer_short": "A computer network connects multiple devices to share resources and communicate.",
+        "answer_detailed": "A computer network is a set of devices (nodes) connected by communication links. Types: LAN (local), WAN (wide-area), MAN (metropolitan). Key concepts: protocols (TCP/IP), OSI model, IP addressing, routing, and switching. The internet is the world's largest network. Networks enable file sharing, email, web browsing, and cloud computing."
+    },
+    {
+        "id": 69,
+        "topic": "DSA",
+        "question": "What is an algorithm?",
+        "answer_short": "An algorithm is a step-by-step procedure to solve a problem or perform a task.",
+        "answer_detailed": "An algorithm is a finite sequence of well-defined instructions to solve a computational problem. Properties: correctness, finiteness, definiteness, input/output. Analyzed by time and space complexity (Big-O). Categories: sorting, searching, graph, dynamic programming, greedy, divide-and-conquer. Good algorithms are the foundation of efficient software."
+    },
+    {
+        "id": 70,
+        "topic": "DSA",
+        "question": "What is a data structure?",
+        "answer_short": "A data structure is a way of organizing data in memory for efficient access and modification.",
+        "answer_detailed": "Data structures define how data is stored and organized. Linear: arrays, linked lists, stacks, queues. Non-linear: trees, graphs. Hash-based: hash tables. Choosing the right data structure is key to algorithm efficiency. Each structure has trade-offs in time/space for operations like insert, delete, search, and traverse."
+    },
+    {
+        "id": 71,
+        "topic": "DSA",
+        "question": "What is an array?",
+        "answer_short": "An array is a collection of elements stored in contiguous memory locations, accessed by index.",
+        "answer_detailed": "An array stores a fixed-size sequence of elements of the same type in contiguous memory. Access by index is O(1). Insertion/deletion at arbitrary positions is O(n) due to shifting. Types: 1D, 2D (matrix), dynamic arrays (ArrayList, Python list). Foundation for many other data structures like heaps and hash tables."
+    },
+    {
+        "id": 72,
+        "topic": "OS",
+        "question": "What is an operating system and what does it do?",
+        "answer_short": "An OS manages hardware and software resources, providing a platform for programs to run.",
+        "answer_detailed": "An operating system sits between hardware and user applications. Core functions: Process management (scheduling, creation, termination), Memory management (allocation, virtual memory), File system (storage organization), I/O management (device drivers), and Security. Popular OSes: Linux, Windows, macOS, Android. The kernel is the core, always running in memory."
+    },
+    {
+        "id": 73,
+        "topic": "DSA",
+        "question": "What is a compiler?",
+        "answer_short": "A compiler translates high-level source code into machine code or executable form.",
+        "answer_detailed": "A compiler transforms source code (C, Java) into machine code or bytecode through phases: Lexical analysis (tokenizing), Parsing (syntax tree), Semantic analysis (type checking), Optimization, and Code generation. Unlike interpreters, compilers translate the whole program before execution. Examples: GCC (C/C++), javac (Java). Produces faster execution than interpreted code."
+    },
+    {
+        "id": 74,
+        "topic": "DSA",
+        "question": "What is artificial intelligence or AI?",
+        "answer_short": "AI is the simulation of human intelligence in machines to perform tasks like reasoning and learning.",
+        "answer_detailed": "Artificial Intelligence (AI) enables machines to perform tasks that typically require human intelligence: reasoning, learning, perception, and language understanding. Subfields: Machine Learning (learning from data), Deep Learning (neural networks), NLP (language), Computer Vision (images), Robotics. Applications: chatbots, recommendation systems, self-driving cars, medical diagnosis."
+    },
+    {
+        "id": 75,
+        "topic": "DSA",
+        "question": "What is machine learning?",
+        "answer_short": "Machine learning is a branch of AI where systems learn from data without being explicitly programmed.",
+        "answer_detailed": "Machine Learning (ML) uses algorithms that improve automatically through experience. Types: Supervised learning (labeled data — classification, regression), Unsupervised learning (unlabeled — clustering, PCA), Reinforcement learning (reward signals). Key algorithms: linear regression, decision trees, SVM, neural networks. Libraries: scikit-learn, TensorFlow, PyTorch."
+    },
+    {
+        "id": 76,
+        "topic": "CN",
+        "question": "What is cybersecurity?",
+        "answer_short": "Cybersecurity protects computer systems, networks, and data from attacks and unauthorized access.",
+        "answer_detailed": "Cybersecurity involves practices, technologies, and policies to protect digital systems. Key areas: network security, application security, cryptography, identity and access management. Common threats: malware, phishing, SQL injection, XSS, DDoS. Key concepts: CIA triad (Confidentiality, Integrity, Availability), firewalls, encryption, MFA. Certifications: CEH, OSCP, CISSP."
+    },
+    {
+        "id": 77,
+        "topic": "OS",
+        "question": "What is cloud computing?",
+        "answer_short": "Cloud computing delivers computing services like servers, storage, and databases over the internet.",
+        "answer_detailed": "Cloud computing provides on-demand access to computing resources over the internet. Service models: IaaS (infrastructure — AWS EC2), PaaS (platform — Heroku), SaaS (software — Gmail). Deployment: public, private, hybrid cloud. Benefits: scalability, cost efficiency, high availability. Key providers: AWS, Azure, Google Cloud. Underpinned by virtualization and distributed systems."
+    },
+    {
+        "id": 78,
+        "topic": "DSA",
+        "question": "What is object oriented programming concepts?",
+        "answer_short": "OOP is built on four pillars: Encapsulation, Inheritance, Polymorphism, and Abstraction.",
+        "answer_detailed": "Object-Oriented Programming organizes software around objects. The four core concepts: (1) Encapsulation — bundling data and methods, hiding internals. (2) Inheritance — child class inherits from parent class. (3) Polymorphism — same method name, different behavior. (4) Abstraction — exposing only essential details. OOP promotes reusability, modularity, and maintainability."
+    },
+    {
+        "id": 79,
+        "topic": "CN",
+        "question": "What is internet and how does it work?",
+        "answer_short": "The internet is a global network of networks that connects billions of devices using TCP/IP protocols.",
+        "answer_detailed": "The internet is a vast network connecting billions of devices worldwide. Data travels as packets routed through routers using the TCP/IP protocol suite. DNS resolves domain names to IP addresses. HTTP/HTTPS powers the web. Key infrastructure: ISPs, undersea cables, data centers, CDNs. The web (WWW) is a service running on top of the internet using HTTP and HTML."
+    },
+    {
+        "id": 80,
+        "topic": "DBMS",
+        "question": "What is SQL?",
+        "answer_short": "SQL (Structured Query Language) is the standard language for managing relational databases.",
+        "answer_detailed": "SQL is used to create, read, update, and delete data in relational databases. Key commands: SELECT (query), INSERT, UPDATE, DELETE (DML); CREATE, ALTER, DROP (DDL); GRANT, REVOKE (DCL). Supports joins, aggregations (COUNT, SUM, AVG), subqueries, and stored procedures. Used in MySQL, PostgreSQL, SQLite, SQL Server, Oracle."
+    },
+    {
+        "id": 81,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn DSA and competitive programming?",
+        "answer_short": "Phase 1: Learn a language (C++/Java/Python). Phase 2: Arrays, strings, recursion, basic sorting. Phase 3: Linked lists, stacks, queues, trees, heaps, hash maps. Phase 4: Graphs (BFS, DFS, Dijkstra), dynamic programming, greedy. Phase 5: Advanced topics — segment trees, tries, bit manipulation. Practice on LeetCode, Codeforces, and HackerRank throughout.",
+        "answer_detailed": "DSA & Competitive Programming Roadmap:\n\nPhase 1 — Language Foundation (2–4 weeks):\n  • Pick C++ (recommended for CP), Java, or Python\n  • Learn syntax, I/O, STL/collections, time/space complexity basics\n  • Understand Big-O notation\n\nPhase 2 — Core Data Structures (4–6 weeks):\n  • Arrays, strings, two-pointer, sliding window\n  • Recursion and backtracking\n  • Linked lists (singly, doubly, circular)\n  • Stacks and queues (monotonic stack, deque)\n  • Basic sorting: bubble, selection, insertion, merge, quicksort\n\nPhase 3 — Intermediate Structures (4–6 weeks):\n  • Binary trees, BST, AVL trees\n  • Heaps / Priority Queues\n  • Hash maps and hash sets\n  • Binary search (on arrays and on answers)\n\nPhase 4 — Algorithms (6–8 weeks):\n  • Graphs: BFS, DFS, topological sort, Union-Find\n  • Shortest paths: Dijkstra, Bellman-Ford, Floyd-Warshall\n  • Dynamic Programming: 0/1 knapsack, LCS, LIS, DP on trees\n  • Greedy algorithms: activity selection, Huffman\n\nPhase 5 — Advanced Topics (ongoing):\n  • Segment trees, Fenwick trees (BIT)\n  • Tries, suffix arrays\n  • Bit manipulation tricks\n  • Game theory, number theory (modular arithmetic, Sieve of Eratosthenes)\n\nResources:\n  • Books: 'Introduction to Algorithms' (CLRS), 'CP3' by Steven Halim\n  • Platforms: LeetCode (patterns), Codeforces (contests), CSES Problem Set\n  • Courses: MIT OpenCourseWare 6.006, Striver's A-Z DSA Sheet\n\nTimeline: 6–12 months to become contest-ready."
+    },
+    {
+        "id": 82,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn web development?",
+        "answer_short": "Phase 1: HTML, CSS, JavaScript basics. Phase 2: Frontend framework (React/Vue). Phase 3: Backend (Node.js + Express or Django/FastAPI). Phase 4: Databases (SQL + NoSQL). Phase 5: REST APIs, authentication, deployment (Docker, CI/CD, cloud). Build projects at every phase.",
+        "answer_detailed": "Full Stack Web Development Roadmap:\n\nPhase 1 — Frontend Basics (4–6 weeks):\n  • HTML5: semantic elements, forms, accessibility\n  • CSS3: flexbox, grid, responsive design, animations\n  • JavaScript: ES6+, DOM manipulation, fetch API, async/await\n  • Tools: Git, VS Code, Chrome DevTools\n\nPhase 2 — Frontend Framework (4–6 weeks):\n  • React.js (most in-demand): components, hooks, state, props, React Router\n  • OR Vue.js / Angular as alternatives\n  • State management: Redux / Zustand / Context API\n  • CSS frameworks: Tailwind CSS or Bootstrap\n\nPhase 3 — Backend Development (4–6 weeks):\n  • Node.js + Express.js (JavaScript stack)\n  • OR Python + Django / FastAPI\n  • REST API design: CRUD, status codes, middleware\n  • Authentication: JWT, OAuth2, sessions/cookies\n\nPhase 4 — Databases (3–4 weeks):\n  • SQL: PostgreSQL or MySQL — joins, indexes, transactions\n  • NoSQL: MongoDB — documents, aggregation\n  • ORMs: Prisma (Node) or SQLAlchemy (Python)\n\nPhase 5 — DevOps & Deployment (3–4 weeks):\n  • Docker: containers, Dockerfiles, docker-compose\n  • CI/CD: GitHub Actions\n  • Cloud: Vercel/Netlify (frontend), Railway/Render/AWS (backend)\n  • Linux basics and SSH\n\nPhase 6 — Advanced (ongoing):\n  • WebSockets, GraphQL, microservices\n  • Performance: caching (Redis), CDN, lazy loading\n  • Security: CORS, HTTPS, input sanitization\n\nResources:\n  • The Odin Project (free, project-based)\n  • Full Stack Open (University of Helsinki)\n  • Roadmap.sh/frontend and roadmap.sh/backend\n\nTimeline: 6–12 months for job-ready full stack skills."
+    },
+    {
+        "id": 83,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn machine learning and AI?",
+        "answer_short": "Phase 1: Python + NumPy + Pandas + Matplotlib. Phase 2: Statistics and linear algebra. Phase 3: Classic ML with scikit-learn (regression, classification, clustering). Phase 4: Deep learning with PyTorch or TensorFlow (CNNs, RNNs, Transformers). Phase 5: Specialise in NLP, CV, or RL and build end-to-end projects.",
+        "answer_detailed": "Machine Learning & AI Roadmap:\n\nPhase 1 — Python for Data Science (3–4 weeks):\n  • Python: comprehensions, OOP, file I/O\n  • NumPy: arrays, broadcasting, vectorisation\n  • Pandas: DataFrames, cleaning, groupby, merging\n  • Matplotlib / Seaborn: plotting and EDA\n\nPhase 2 — Math Foundations (4–6 weeks):\n  • Linear Algebra: vectors, matrices, eigenvalues (3Blue1Brown series)\n  • Statistics: distributions, hypothesis testing, Bayes' theorem\n  • Calculus: derivatives, chain rule, gradients\n  • Probability: conditional probability, expectation, variance\n\nPhase 3 — Classical Machine Learning (4–6 weeks):\n  • Supervised: Linear/Logistic Regression, Decision Trees, Random Forest, SVM, KNN\n  • Unsupervised: K-Means, PCA, DBSCAN\n  • Model evaluation: train/test split, cross-validation, precision/recall, ROC-AUC\n  • Tool: scikit-learn\n\nPhase 4 — Deep Learning (6–8 weeks):\n  • Neural networks: forward/back propagation, activations, loss functions\n  • CNNs: image classification, transfer learning (ResNet, EfficientNet)\n  • RNNs / LSTMs: sequence modelling\n  • Transformers: attention mechanism, BERT, GPT basics\n  • Frameworks: PyTorch (recommended) or TensorFlow/Keras\n\nPhase 5 — Specialisation (choose one):\n  • NLP: HuggingFace, fine-tuning LLMs, RAG pipelines\n  • Computer Vision: YOLO, segmentation, OpenCV\n  • Reinforcement Learning: Q-learning, PPO, OpenAI Gym\n  • MLOps: MLflow, DVC, model deployment with FastAPI + Docker\n\nResources:\n  • Courses: Andrew Ng's ML Specialisation (Coursera), fast.ai\n  • Books: 'Hands-On ML' by Aurélien Géron, 'Deep Learning' by Goodfellow\n  • Practice: Kaggle competitions\n\nTimeline: 8–14 months for a solid ML engineering profile."
+    },
+    {
+        "id": 84,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn system design?",
+        "answer_short": "Phase 1: Understand basics — scalability, latency, throughput, CAP theorem. Phase 2: Core components — load balancers, caches, databases, message queues. Phase 3: Design patterns — microservices, event-driven, CQRS. Phase 4: Practice designing real systems (URL shortener, Twitter, Netflix). Read system design blogs and case studies.",
+        "answer_detailed": "System Design Roadmap:\n\nPhase 1 — Fundamentals (3–4 weeks):\n  • Scalability: vertical vs horizontal scaling\n  • Latency, throughput, availability, reliability\n  • CAP theorem and BASE vs ACID\n  • SLAs, SLOs, SLIs — what they mean in practice\n  • Client-server model, HTTP, REST vs gRPC\n\nPhase 2 — Core Building Blocks (4–5 weeks):\n  • Load Balancers: round-robin, least connections, consistent hashing\n  • Caching: in-memory (Redis, Memcached), CDN, cache eviction policies (LRU)\n  • Databases: SQL vs NoSQL trade-offs, sharding, replication, indexing\n  • Message Queues: Kafka, RabbitMQ — async processing, pub/sub\n  • Storage: object storage (S3), blob storage, file systems\n  • DNS, reverse proxies (Nginx), API Gateways\n\nPhase 3 — Design Patterns (3–4 weeks):\n  • Monolith vs microservices — when to use each\n  • Event-driven architecture and eventual consistency\n  • CQRS and event sourcing\n  • Rate limiting: token bucket, leaky bucket\n  • Circuit breaker, retry, and backoff patterns\n  • Distributed transactions and sagas\n\nPhase 4 — Practice Designing Systems (ongoing):\n  • URL Shortener (hashing, redirection, analytics)\n  • Twitter / Instagram feed (fan-out, timelines, media storage)\n  • Netflix (video streaming, CDN, recommendations)\n  • WhatsApp (real-time messaging, WebSockets, presence)\n  • Uber (geospatial indexing, dynamic pricing, matching)\n  • Google Search (crawling, indexing, ranking)\n\nPhase 5 — Real-World Reading:\n  • Engineering blogs: Uber, Netflix, Airbnb, Discord, Cloudflare\n  • Papers: Google Bigtable, Amazon Dynamo, Kafka\n\nResources:\n  • Book: 'Designing Data-Intensive Applications' by Martin Kleppmann (essential)\n  • Courses: System Design Primer (GitHub), ByteByteGo by Alex Xu\n  • YouTube: Gaurav Sen, Hussein Nasser\n\nTimeline: 3–6 months to be interview-ready for FAANG system design rounds."
+    },
+    {
+        "id": 85,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn cybersecurity?",
+        "answer_short": "Phase 1: Networking basics (TCP/IP, DNS, HTTP). Phase 2: Linux and command-line skills. Phase 3: Core security concepts (CIA triad, encryption, authentication). Phase 4: Ethical hacking tools (Nmap, Burp Suite, Metasploit). Phase 5: Specialise in penetration testing, SOC/blue team, or AppSec. Practice on TryHackMe and HackTheBox.",
+        "answer_detailed": "Cybersecurity Roadmap:\n\nPhase 1 — Networking & OS Foundations (4–6 weeks):\n  • OSI and TCP/IP models\n  • IP addressing, subnetting, DNS, DHCP, HTTP/S, TLS\n  • Linux command line: file permissions, processes, networking commands\n  • Windows fundamentals: Active Directory, registry, PowerShell basics\n  • Wireshark for traffic analysis\n\nPhase 2 — Core Security Concepts (3–4 weeks):\n  • CIA Triad: confidentiality, integrity, availability\n  • Cryptography: symmetric/asymmetric encryption, hashing, PKI, TLS handshake\n  • Authentication & authorization: MFA, OAuth, SAML\n  • Common vulnerabilities: OWASP Top 10 (SQLi, XSS, CSRF, IDOR, etc.)\n  • Security frameworks: NIST, ISO 27001, MITRE ATT&CK\n\nPhase 3 — Ethical Hacking & Offensive Security (6–8 weeks):\n  • Reconnaissance: Nmap, Shodan, OSINT techniques\n  • Exploitation: Metasploit, manual CVE exploitation\n  • Web hacking: Burp Suite, SQL injection, XSS, broken auth\n  • Password attacks: Hashcat, John the Ripper\n  • Post-exploitation: privilege escalation, lateral movement\n  • Practice: TryHackMe (beginner) → HackTheBox (intermediate)\n\nPhase 4 — Defensive Security / Blue Team (4–6 weeks):\n  • SIEM tools: Splunk, ELK Stack — log analysis and alerting\n  • Incident response lifecycle\n  • Threat hunting and IOC analysis\n  • Vulnerability management: Nessus, OpenVAS\n  • Firewalls, IDS/IPS configuration\n\nPhase 5 — Specialisation (choose one):\n  • Penetration Tester: OSCP certification path\n  • SOC Analyst: CompTIA Security+ → CySA+\n  • AppSec Engineer: secure code review, SAST/DAST tools\n  • Cloud Security: AWS/Azure security services, shared responsibility model\n  • Malware Analyst: reverse engineering, IDA Pro, Ghidra\n\nCertifications (in order):\n  CompTIA A+ → Network+ → Security+ → CEH / eJPT → OSCP\n\nResources:\n  • TryHackMe learning paths (free tier available)\n  • 'The Web Application Hacker's Handbook'\n  • TCM Security courses, IppSec YouTube for HTB walkthroughs\n\nTimeline: 6–12 months to entry-level SOC or junior pentester role."
+    },
+    {
+        "id": 86,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn DevOps and cloud computing?",
+        "answer_short": "Phase 1: Linux + networking + Git. Phase 2: Scripting with Bash/Python. Phase 3: Docker and Kubernetes. Phase 4: CI/CD pipelines (GitHub Actions, Jenkins). Phase 5: Cloud platform (AWS/Azure/GCP) and Infrastructure as Code (Terraform). Get a cloud certification to validate skills.",
+        "answer_detailed": "DevOps & Cloud Computing Roadmap:\n\nPhase 1 — Foundations (4–5 weeks):\n  • Linux: file system, permissions, processes, systemd, cron\n  • Networking: TCP/IP, DNS, HTTP/S, load balancing, firewalls\n  • Git: branching strategies (GitFlow), rebasing, pull requests\n  • Basic scripting: Bash (essential) + Python for automation\n\nPhase 2 — Containerisation (3–4 weeks):\n  • Docker: images, containers, Dockerfiles, volumes, networking\n  • Docker Compose: multi-container apps\n  • Container registries: Docker Hub, ECR, GCR\n\nPhase 3 — Container Orchestration (4–6 weeks):\n  • Kubernetes (K8s): pods, deployments, services, ingress, ConfigMaps, secrets\n  • Helm: package management for K8s\n  • Monitoring K8s: kubectl, Lens, K9s\n\nPhase 4 — CI/CD Pipelines (3–4 weeks):\n  • GitHub Actions: workflow YAML, triggers, secrets, matrix builds\n  • Jenkins: pipelines, plugins, agents\n  • Pipeline patterns: build → test → security scan → deploy → rollback\n  • GitOps: ArgoCD, Flux\n\nPhase 5 — Cloud Platforms (6–8 weeks):\n  • Pick one: AWS (most jobs), Azure (enterprise), GCP (ML workloads)\n  • AWS core: EC2, S3, RDS, Lambda, VPC, IAM, CloudWatch, EKS\n  • Infrastructure as Code: Terraform (provider-agnostic, preferred)\n  • Configuration management: Ansible\n\nPhase 6 — Observability & Security (3–4 weeks):\n  • Monitoring: Prometheus + Grafana\n  • Logging: ELK Stack / Loki\n  • Alerting and SLOs\n  • Cloud security: IAM best practices, secrets management (Vault), RBAC\n\nCertifications (recommended path):\n  • AWS Cloud Practitioner → AWS Solutions Architect Associate\n  • CKA (Certified Kubernetes Administrator)\n  • HashiCorp Terraform Associate\n\nResources:\n  • KodeKloud (hands-on labs), TechWorld with Nana (YouTube)\n  • 'The Phoenix Project' (DevOps culture)\n  • Roadmap.sh/devops\n\nTimeline: 8–12 months to a junior DevOps/Cloud engineer role."
+    },
+    {
+        "id": 87,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn mobile development?",
+        "answer_short": "For Android: learn Kotlin + Jetpack Compose + Android SDK. For iOS: learn Swift + SwiftUI + Xcode. For cross-platform: learn Flutter (Dart) or React Native (JavaScript). Phase through UI basics, state management, APIs, local storage, and app store deployment.",
+        "answer_detailed": "Mobile Development Roadmap:\n\n--- CHOOSE YOUR PATH ---\n\nPath A — Android Development:\n  Phase 1 (3–4 weeks): Kotlin fundamentals — syntax, OOP, coroutines, lambdas\n  Phase 2 (4–5 weeks): Android basics — Activities, Fragments, Intents, Jetpack Compose UI\n  Phase 3 (3–4 weeks): Architecture — MVVM, ViewModel, LiveData / StateFlow\n  Phase 4 (3–4 weeks): Jetpack libraries — Navigation, Room (SQLite), WorkManager\n  Phase 5 (3–4 weeks): Networking — Retrofit, OkHttp, REST API integration\n  Phase 6: Publishing to Google Play Store\n\nPath B — iOS Development:\n  Phase 1 (3–4 weeks): Swift fundamentals — optionals, protocols, closures, generics\n  Phase 2 (4–5 weeks): SwiftUI — views, modifiers, state, bindings\n  Phase 3 (3–4 weeks): Architecture — MVVM, Combine framework\n  Phase 4 (3–4 weeks): Core Data (local storage), URLSession for APIs\n  Phase 5: TestFlight beta testing → App Store submission\n\nPath C — Cross-Platform (Recommended for beginners or solo devs):\n\n  Flutter (most popular cross-platform):\n    • Dart language basics (1–2 weeks)\n    • Flutter widgets, layouts, themes\n    • State management: Provider / Riverpod / Bloc\n    • Firebase integration (auth, Firestore, storage)\n    • Platform channels for native features\n    • Deploy to both Google Play and App Store\n\n  React Native (if you know JavaScript/React):\n    • React Native components vs web React differences\n    • Expo (managed workflow for beginners)\n    • Navigation: React Navigation\n    • State: Redux / Zustand\n    • Native modules for device features\n\nCommon to all paths:\n  • API integration with REST or GraphQL\n  • Offline-first design with local storage\n  • Push notifications\n  • Authentication flows (OAuth, JWT)\n  • App performance profiling\n  • Accessibility\n\nResources:\n  • Android: developer.android.com official docs, Philipp Lackner (YouTube)\n  • iOS: Hacking with Swift by Paul Hudson (free)\n  • Flutter: flutter.dev codelabs, The Net Ninja\n  • React Native: official docs, William Candillon (YouTube)\n\nTimeline: 4–8 months to publish your first production app."
+    },
+    {
+        "id": 88,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn frontend development?",
+        "answer_short": "Phase 1: HTML5 and CSS3. Phase 2: JavaScript (ES6+). Phase 3: React or Vue. Phase 4: State management, Tailwind CSS, TypeScript. Phase 5: Performance optimisation, testing, and deployment. Build real projects at every step.",
+        "answer_detailed": "Frontend Development Roadmap:\n\nPhase 1 — HTML & CSS (3–4 weeks):\n  • HTML5: semantic tags, forms, accessibility (ARIA)\n  • CSS3: box model, flexbox, grid, animations, transitions\n  • Responsive design: media queries, mobile-first approach\n  • Tools: VS Code, Chrome DevTools\n\nPhase 2 — JavaScript (5–6 weeks):\n  • ES6+: let/const, arrow functions, destructuring, spread, modules\n  • DOM manipulation and events\n  • Async JS: callbacks, promises, async/await, fetch API\n  • Error handling, closures, prototypes\n  • Web APIs: localStorage, sessionStorage, geolocation\n\nPhase 3 — React.js (5–6 weeks):\n  • Components, JSX, props, state\n  • Hooks: useState, useEffect, useContext, useRef, useMemo\n  • React Router for navigation\n  • Lifting state up, component composition\n  • OR Vue.js / Svelte as alternatives\n\nPhase 4 — Ecosystem & Tooling (3–4 weeks):\n  • TypeScript: types, interfaces, generics\n  • Tailwind CSS or styled-components\n  • State management: Redux Toolkit / Zustand / Jotai\n  • Build tools: Vite, Webpack basics\n  • Package management: npm / yarn / pnpm\n\nPhase 5 — Quality & Performance (3–4 weeks):\n  • Testing: Jest + React Testing Library, Cypress (E2E)\n  • Accessibility auditing: Lighthouse, axe\n  • Performance: lazy loading, code splitting, Core Web Vitals\n  • SEO basics and meta tags\n\nPhase 6 — Deployment & Next Steps:\n  • Deploy with Vercel or Netlify\n  • Next.js (SSR, SSG, App Router) — opens full-stack roles\n  • GraphQL with Apollo Client\n  • Progressive Web Apps (PWAs)\n\nProjects to build:\n  • Portfolio site, todo app, weather app, e-commerce UI, dashboard\n\nResources:\n  • The Odin Project (free), Frontend Mentor (challenges)\n  • JavaScript.info (best JS reference)\n  • Kevin Powell YouTube (CSS mastery)\n\nTimeline: 5–9 months to junior frontend developer level."
+    },
+    {
+        "id": 89,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn backend development?",
+        "answer_short": "Phase 1: Pick a language (Python/Node.js/Java/Go). Phase 2: Build REST APIs with a framework (Express, Django, Spring). Phase 3: Databases — SQL and NoSQL. Phase 4: Auth, security, caching. Phase 5: Deployment, Docker, cloud. Focus on building APIs that power real applications.",
+        "answer_detailed": "Backend Development Roadmap:\n\nPhase 1 — Language & Basics (3–4 weeks):\n  • Pick a backend language:\n    - Python: readable, great for APIs and ML (Django, FastAPI)\n    - Node.js: same language as frontend (Express.js)\n    - Java: enterprise standard (Spring Boot)\n    - Go: performance-focused, microservices-friendly\n  • OOP concepts, error handling, file I/O\n  • Command line and Git\n\nPhase 2 — Web Frameworks & REST APIs (4–5 weeks):\n  • Node.js: Express.js — routing, middleware, request/response cycle\n  • Python: FastAPI (modern) or Django REST Framework\n  • REST principles: CRUD, HTTP verbs, status codes, versioning\n  • API design best practices: pagination, filtering, error responses\n  • Postman / Thunder Client for testing APIs\n\nPhase 3 — Databases (4–5 weeks):\n  • SQL: PostgreSQL or MySQL\n    - Schema design, normalization\n    - Joins, indexes, transactions\n    - ORM: Prisma (Node), SQLAlchemy (Python), Hibernate (Java)\n  • NoSQL: MongoDB\n    - Document model, aggregation pipeline\n  • When to use SQL vs NoSQL\n\nPhase 4 — Auth & Security (3–4 weeks):\n  • Authentication: JWT, sessions, cookies, refresh tokens\n  • OAuth2 / OpenID Connect (social login)\n  • Password hashing: bcrypt, Argon2\n  • Security: input validation, rate limiting, CORS, HTTPS, SQL injection prevention\n\nPhase 5 — Advanced Backend (3–4 weeks):\n  • Caching: Redis — session storage, rate limiting, query caching\n  • Background jobs: queues (Bull, Celery), cron jobs\n  • WebSockets for real-time features\n  • File uploads: S3 or local storage\n  • Email and notification services\n\nPhase 6 — Deployment (3–4 weeks):\n  • Docker and docker-compose\n  • Server setup: Linux VPS, Nginx reverse proxy\n  • Cloud: Railway, Render, AWS EC2 / Lambda\n  • Environment variables and secrets management\n  • Logging and error monitoring (Sentry)\n\nProjects to build:\n  • REST API for a blog, authentication service, e-commerce backend, chat API\n\nResources:\n  • Full Stack Open (free), Hussein Nasser (YouTube — backend deep dives)\n  • 'Clean Code' by Robert Martin, 'Designing Data-Intensive Applications'\n\nTimeline: 6–10 months to backend developer role."
+    },
+    {
+        "id": 90,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to learn data science?",
+        "answer_short": "Phase 1: Python + Pandas + NumPy + Matplotlib. Phase 2: Statistics and probability. Phase 3: SQL for data querying. Phase 4: Machine learning with scikit-learn. Phase 5: Data storytelling, dashboards, and real-world projects on Kaggle.",
+        "answer_detailed": "Data Science Roadmap:\n\nPhase 1 — Python for Data (3–4 weeks):\n  • Python: lists, dicts, functions, comprehensions, OOP basics\n  • NumPy: arrays, broadcasting, vectorised operations\n  • Pandas: Series, DataFrames, merging, groupby, pivot tables, missing data\n  • Matplotlib + Seaborn: line, bar, scatter, heatmaps, box plots\n\nPhase 2 — Statistics & Math (3–4 weeks):\n  • Descriptive stats: mean, median, mode, variance, standard deviation\n  • Probability: distributions (normal, binomial, Poisson), Bayes' theorem\n  • Inferential stats: hypothesis testing, p-values, confidence intervals, t-tests, chi-square\n  • Correlation vs causation\n  • Linear algebra basics for ML\n\nPhase 3 — SQL & Data Engineering Basics (3–4 weeks):\n  • SQL: SELECT, WHERE, GROUP BY, HAVING, JOINs, window functions, CTEs\n  • Database: PostgreSQL or BigQuery\n  • Data pipelines basics: ETL concepts\n  • Intro to Spark for large datasets\n\nPhase 4 — Machine Learning (5–6 weeks):\n  • Supervised learning: regression, classification, decision trees, random forest, XGBoost\n  • Unsupervised: clustering (K-Means), dimensionality reduction (PCA, t-SNE)\n  • Model evaluation: cross-validation, confusion matrix, ROC-AUC, RMSE\n  • Feature engineering and selection\n  • scikit-learn pipelines\n\nPhase 5 — Data Storytelling & Tools (3–4 weeks):\n  • Jupyter Notebooks best practices\n  • Dashboards: Tableau, Power BI, or Plotly Dash / Streamlit\n  • Storytelling with data: choosing the right chart, narrative structure\n  • A/B testing and experimentation\n\nPhase 6 — Real Projects & Specialisation:\n  • Kaggle competitions for hands-on practice\n  • Domain specialisation: business analytics, healthcare, finance, sports\n  • Portfolio: 3–5 end-to-end case studies on GitHub\n\nResources:\n  • 'Python for Data Analysis' by Wes McKinney\n  • Kaggle free courses (pandas, ML, SQL)\n  • StatQuest YouTube (stats & ML explained visually)\n  • 'Storytelling with Data' by Cole Nussbaumer Knaflic\n\nTimeline: 6–10 months to a junior data analyst or data scientist role."
+    },
+    {
+        "id": 91,
+        "topic": "Roadmap",
+        "question": "How to become a software engineer from scratch?",
+        "answer_short": "Step 1: Pick a language (Python or JavaScript). Step 2: Learn DSA fundamentals. Step 3: Build projects. Step 4: Learn web dev or another specialisation. Step 5: Contribute to open source. Step 6: Prepare for interviews with LeetCode + system design. Build a GitHub portfolio throughout.",
+        "answer_detailed": "Software Engineer from Scratch Roadmap:\n\nMonth 1–2 — Programming Foundations:\n  • Pick Python (easier syntax) or JavaScript (web-native)\n  • Variables, data types, control flow, functions, loops\n  • OOP: classes, objects, inheritance, encapsulation\n  • Basic data structures: arrays, dictionaries/maps\n  • Recommended: CS50 by Harvard (free on edX)\n\nMonth 2–4 — Core CS Concepts:\n  • Data Structures: arrays, stacks, queues, linked lists, trees, graphs, hash maps\n  • Algorithms: sorting, searching, recursion, BFS, DFS\n  • Time and space complexity (Big-O)\n  • Version control: Git + GitHub (essential from day 1)\n  • Basic Linux and command line\n\nMonth 4–7 — Specialisation (pick one):\n  • Web Dev: HTML/CSS/JS → React → Node.js/Django → databases\n  • Data/ML: Pandas → scikit-learn → deep learning\n  • Mobile: Flutter or React Native\n  • DevOps: Docker → Kubernetes → Cloud\n\nMonth 7–9 — Projects & Portfolio:\n  • Build 3–5 real projects with source code on GitHub\n  • Write README files and document your work\n  • Deploy at least 2 projects publicly\n  • Contribute to open source (good first issues on GitHub)\n\nMonth 9–12 — Job Preparation:\n  • LeetCode: 100–150 problems (Easy to Medium, then Hard)\n  • System design basics (for mid/senior, but good to start early)\n  • Resume: 1 page, quantified impact, ATS-friendly\n  • LinkedIn: complete profile, connect with engineers\n  • Mock interviews: Pramp, Interviewing.io, peer practice\n\nMindset tips:\n  • Consistency beats intensity — code daily even if just 30 minutes\n  • Build things you find interesting\n  • Don't tutorial-hop; finish what you start\n  • Join communities: Discord servers, local meetups, Twitter/X tech community\n\nResources:\n  • CS50 (Harvard), The Odin Project, freeCodeCamp\n  • 'Clean Code' by Robert Martin\n  • NeetCode.io for LeetCode patterns\n\nTimeline: 10–18 months to first job with consistent effort."
+    },
+    {
+        "id": 92,
+        "topic": "Roadmap",
+        "question": "What is the roadmap to crack FAANG or product-based company interviews?",
+        "answer_short": "Phase 1: Master DSA (LeetCode 150+ problems). Phase 2: Learn system design (Designing Data-Intensive Applications + ByteByteGo). Phase 3: Behavioural prep using STAR method. Phase 4: Mock interviews. Focus on patterns, not memorization, and grind consistently over 3–6 months.",
+        "answer_detailed": "FAANG / Product-Based Company Interview Roadmap:\n\nPhase 1 — DSA Mastery (2–3 months):\n  • Learn patterns, not just solutions:\n    - Two pointers, sliding window, fast/slow pointer\n    - Binary search (on arrays and on answer space)\n    - BFS / DFS / topological sort\n    - Dynamic programming (1D, 2D, interval, tree DP)\n    - Heap, monotonic stack, union-find\n    - Backtracking and recursion trees\n  • Target: LeetCode Blind 75 → NeetCode 150 → topic-wise grinding\n  • Time complexity analysis for every solution\n  • Practice explaining your thought process out loud\n\nPhase 2 — System Design (1–2 months, start earlier for senior roles):\n  • Framework for every question:\n    1. Clarify requirements (functional + non-functional)\n    2. Estimate scale (QPS, storage, bandwidth)\n    3. High-level design (components and flow)\n    4. Deep dive into bottlenecks\n    5. Discuss trade-offs\n  • Must-know systems: URL shortener, rate limiter, WhatsApp, YouTube, Uber\n  • Resources: DDIA book, ByteByteGo newsletter, Gaurav Sen YouTube\n\nPhase 3 — Behavioural Interviews (2–3 weeks):\n  • STAR method: Situation, Task, Action, Result\n  • Prepare 8–10 stories covering: leadership, conflict, failure, impact, ambiguity\n  • Amazon: 16 Leadership Principles (know them all)\n  • Questions to expect: 'Tell me about yourself', 'Why our company?', 'Biggest failure?'\n\nPhase 4 — Mock Interviews:\n  • Pramp (free peer mocks)\n  • Interviewing.io (anonymous mocks with engineers)\n  • Record yourself solving problems to review communication\n\nPhase 5 — Company-Specific Prep:\n  • Research the company's engineering blog\n  • Understand their tech stack and products\n  • Glassdoor / Leetcode discuss for recent interview questions\n\nTimeline & Strategy:\n  • 3–6 months of consistent daily prep (2–3 hours/day)\n  • First 6 weeks: easy problems + fundamentals\n  • Next 8 weeks: medium problems by topic\n  • Last 4 weeks: hard problems + mocks + system design revision\n  • Apply to 20–30 companies; treat every interview as practice\n\nResources:\n  • NeetCode.io (patterns + video explanations)\n  • 'Cracking the Coding Interview' by Gayle McDowell\n  • TechLead on YouTube (culture insights)\n  • levels.fyi (salary benchmarks)\n\nSuccess rate improves dramatically with: consistency, pattern recognition, and mock interview practice."
+    },
+    {
+        "id": 93,
+        "topic": "General",
+        "question": "How can you help me?",
+        "answer_short": "I'm your CS-AI Assistant! I can answer questions on DSA, OS, DBMS, CN, OOP, AI/ML, Cybersecurity, Compilers, and more. Ask me to explain concepts, compare topics, or guide you through learning roadmaps.",
+        "answer_detailed": "Here's everything I can help you with:\n\n📚 Core CS Subjects:\n  • Data Structures & Algorithms (DSA) — arrays, trees, graphs, sorting, DP, and more\n  • Operating Systems (OS) — processes, memory management, scheduling, deadlocks\n  • Database Management Systems (DBMS) — SQL, normalization, transactions, indexing\n  • Computer Networks (CN) — OSI model, TCP/IP, DNS, HTTP, routing\n  • Object-Oriented Programming (OOP) — classes, inheritance, polymorphism, design patterns\n\n🤖 Advanced Topics:\n  • Artificial Intelligence & Machine Learning — concepts, algorithms, model evaluation\n  • Cybersecurity — encryption, threats, firewalls, authentication\n  • Compilers — lexical analysis, parsing, code generation\n\n🗺️ Learning Roadmaps:\n  • Step-by-step roadmaps for Data Science, Software Engineering, ML, and FAANG interview prep\n\n💬 How to use me:\n  • Ask any CS concept question: 'What is a binary search tree?'\n  • Compare topics: 'What is the difference between TCP and UDP?'\n  • Get roadmap guidance: 'How do I become a data scientist?'\n  • Toggle Short / Detailed mode for concise or in-depth answers\n\nJust type your question and I'll do my best to help!"
+    }
+]
